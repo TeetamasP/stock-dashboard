@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# Builds
+dist/
+build/
+
+# Environment / Local
+.env
+.env.*
+.DS_Store
+*.log
+
+# Secrets & Local Automation Scripts (excluded from public repo)
+API
+reporter.py
+agent.py
+daily_update.py
+researcher.py
+scanner.py
+shay_news.py
+timing_agent.py
+update_portfolio.py
+test_yf.py
+*.bat
+output.json
+competitive_analysis.json
+shay_latest_news.json
+timing_report.md

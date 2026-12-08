@@ -1,0 +1,6 @@
+{
+  "Foundation": ["GOOGL", "AMZN", "AAPL", "V", "SPGI", "SPY", "COST"],
+  "Hyper-Growth": ["NVDA", "ASML", "PLTR"],
+  "Soon": ["IPWR", "CEG"],
+  "Future": ["ASTS", "RKLB", "IONQ", "TEM"]
+}

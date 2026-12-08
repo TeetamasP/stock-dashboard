@@ -1,0 +1,67 @@
+{
+  "GOOGL": {
+    "shares": 5,
+    "avgPrice": 180.0
+  },
+  "NVDA": {
+    "shares": 10,
+    "avgPrice": 120.0
+  },
+  "TEM": {
+    "shares": 10,
+    "avgPrice": 50.0
+  },
+  "AAPL": {
+    "shares": 4,
+    "avgPrice": 210.0
+  },
+  "SPY": {
+    "shares": 2,
+    "avgPrice": 550.0
+  },
+  "AMZN": {
+    "shares": 4,
+    "avgPrice": 200.0
+  },
+  "V": {
+    "shares": 2,
+    "avgPrice": 300.0
+  },
+  "ASTS": {
+    "shares": 15,
+    "avgPrice": 25.0
+  },
+  "SPGI": {
+    "shares": 1,
+    "avgPrice": 450.0
+  },
+  "COST": {
+    "shares": 1,
+    "avgPrice": 900.0
+  },
+  "PLTR": {
+    "shares": 15,
+    "avgPrice": 75.0
+  },
+  "IPWR": {
+    "shares": 50,
+    "avgPrice": 8.0
+  },
+  "ASML": {
+    "shares": 1,
+    "avgPrice": 750.0
+  },
+  "CEG": {
+    "shares": 2,
+    "avgPrice": 250.0
+  },
+  "RKLB": {
+    "shares": 20,
+    "avgPrice": 20.0
+  },
+  "IONQ": {
+    "shares": 15,
+    "avgPrice": 30.0
+  },
+  "CASH_USD": 2500.0
+}
